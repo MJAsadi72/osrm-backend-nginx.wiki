@@ -127,8 +127,3 @@ get distance and duration between two point based on mode. option "-s" is first 
 
 [BSD 2-Clause "Simplified" License](https://github.com/MJAsadi72/osrm-backend-nginx/blob/main/LICENSE)
 
-
-## Support
-
-For support, email fake@fake.com or join our Slack channel.
-
