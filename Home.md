@@ -103,7 +103,7 @@ get status of containers
   running
 ```
 
-get distance and duration between two point based on mode. option "-s" is first point and "-d" means second point with format "<Longitude>,<Latitude>"
+get distance and duration between two point based on mode. option "-s" is first point and "-d" means second point with format "\<Longitude\>,\<Latitude\>"
 
 ```bash
   ./run.sh get -s <FIRST_Longitude,FIRST_Latitude> -d <SECOND_Longitude,SECOND_Latitude>
